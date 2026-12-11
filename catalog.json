@@ -1,0 +1,536 @@
+{
+  "stalls": [
+    {
+      "id": 1,
+      "name": "Dapur Laksa Borneo",
+      "description": "Sarawak laksa and spicy noodles",
+      "category": "laksa"
+    },
+    {
+      "id": 2,
+      "name": "Mee Corner 88",
+      "description": "Kolo mee, kampua and noodle favourites",
+      "category": "noodles"
+    },
+    {
+      "id": 3,
+      "name": "Pansuh & Panggang",
+      "description": "Bamboo chicken and grilled specials",
+      "category": "heritage"
+    },
+    {
+      "id": 4,
+      "name": "Nasi Kampung",
+      "description": "Local rice plates and hearty meals",
+      "category": "rice"
+    },
+    {
+      "id": 5,
+      "name": "Midin Garden",
+      "description": "Vegetables and vegetarian plates",
+      "category": "vegetarian"
+    },
+    {
+      "id": 6,
+      "name": "Kopi Sungai",
+      "description": "Coffee, tea and milky drinks",
+      "category": "drinks"
+    },
+    {
+      "id": 7,
+      "name": "Buah Segar Bar",
+      "description": "Tropical juices and refreshing drinks",
+      "category": "juices"
+    },
+    {
+      "id": 8,
+      "name": "Kuih Warisan",
+      "description": "Traditional kuih and sweet bites",
+      "category": "dessert"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "stall_id": 1,
+      "name": "Sarawak Laksa",
+      "price_sen": 950,
+      "image": "menu_01.jpg",
+      "stock": 40,
+      "tag": "laksa",
+      "description": "Prepared by Dapur Laksa Borneo. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 2,
+      "stall_id": 1,
+      "name": "Laksa Special Prawn",
+      "price_sen": 1350,
+      "image": "menu_02.jpg",
+      "stock": 40,
+      "tag": "laksa",
+      "description": "Prepared by Dapur Laksa Borneo. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 3,
+      "stall_id": 1,
+      "name": "Laksa Chicken",
+      "price_sen": 850,
+      "image": "menu_03.jpg",
+      "stock": 40,
+      "tag": "laksa",
+      "description": "Prepared by Dapur Laksa Borneo. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 4,
+      "stall_id": 1,
+      "name": "Curry Mee",
+      "price_sen": 800,
+      "image": "menu_04.jpg",
+      "stock": 40,
+      "tag": "laksa",
+      "description": "Prepared by Dapur Laksa Borneo. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 5,
+      "stall_id": 1,
+      "name": "Laksa + Egg",
+      "price_sen": 1050,
+      "image": "menu_05.jpg",
+      "stock": 40,
+      "tag": "laksa",
+      "description": "Prepared by Dapur Laksa Borneo. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 6,
+      "stall_id": 1,
+      "name": "Laksa Vegetarian",
+      "price_sen": 800,
+      "image": "menu_06.jpg",
+      "stock": 40,
+      "tag": "laksa",
+      "description": "Prepared by Dapur Laksa Borneo. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 7,
+      "stall_id": 2,
+      "name": "Kolo Mee Original",
+      "price_sen": 650,
+      "image": "menu_07.jpg",
+      "stock": 40,
+      "tag": "noodles",
+      "description": "Prepared by Mee Corner 88. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 8,
+      "stall_id": 2,
+      "name": "Kolo Mee Special",
+      "price_sen": 900,
+      "image": "menu_08.jpg",
+      "stock": 40,
+      "tag": "noodles",
+      "description": "Prepared by Mee Corner 88. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 9,
+      "stall_id": 2,
+      "name": "Kampua Mee",
+      "price_sen": 650,
+      "image": "menu_09.jpg",
+      "stock": 40,
+      "tag": "noodles",
+      "description": "Prepared by Mee Corner 88. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 10,
+      "stall_id": 2,
+      "name": "Wonton Mee",
+      "price_sen": 800,
+      "image": "menu_10.jpg",
+      "stock": 40,
+      "tag": "noodles",
+      "description": "Prepared by Mee Corner 88. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 11,
+      "stall_id": 2,
+      "name": "Mee Goreng",
+      "price_sen": 700,
+      "image": "menu_11.jpg",
+      "stock": 40,
+      "tag": "noodles",
+      "description": "Prepared by Mee Corner 88. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 12,
+      "stall_id": 2,
+      "name": "Mee Pok",
+      "price_sen": 700,
+      "image": "menu_12.jpg",
+      "stock": 40,
+      "tag": "noodles",
+      "description": "Prepared by Mee Corner 88. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 13,
+      "stall_id": 3,
+      "name": "Ayam Pansuh",
+      "price_sen": 1500,
+      "image": "menu_13.jpg",
+      "stock": 40,
+      "tag": "heritage",
+      "description": "Prepared by Pansuh & Panggang. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 14,
+      "stall_id": 3,
+      "name": "Ayam Pansuh Set",
+      "price_sen": 1900,
+      "image": "menu_14.jpg",
+      "stock": 40,
+      "tag": "heritage",
+      "description": "Prepared by Pansuh & Panggang. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 15,
+      "stall_id": 3,
+      "name": "Chicken Satay",
+      "price_sen": 900,
+      "image": "menu_15.jpg",
+      "stock": 40,
+      "tag": "heritage",
+      "description": "Prepared by Pansuh & Panggang. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 16,
+      "stall_id": 3,
+      "name": "Grilled Chicken Rice",
+      "price_sen": 1200,
+      "image": "menu_16.jpg",
+      "stock": 40,
+      "tag": "heritage",
+      "description": "Prepared by Pansuh & Panggang. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 17,
+      "stall_id": 3,
+      "name": "Grilled Wings",
+      "price_sen": 1000,
+      "image": "menu_17.jpg",
+      "stock": 40,
+      "tag": "heritage",
+      "description": "Prepared by Pansuh & Panggang. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 18,
+      "stall_id": 3,
+      "name": "Fish Soup",
+      "price_sen": 1000,
+      "image": "menu_18.jpg",
+      "stock": 40,
+      "tag": "heritage",
+      "description": "Prepared by Pansuh & Panggang. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 19,
+      "stall_id": 4,
+      "name": "Nasi Lemak Ayam",
+      "price_sen": 1000,
+      "image": "menu_19.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Prepared by Nasi Kampung. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 20,
+      "stall_id": 4,
+      "name": "Nasi Goreng Kampung",
+      "price_sen": 800,
+      "image": "menu_20.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Prepared by Nasi Kampung. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 21,
+      "stall_id": 4,
+      "name": "Nasi Ayam",
+      "price_sen": 900,
+      "image": "menu_21.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Prepared by Nasi Kampung. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 22,
+      "stall_id": 4,
+      "name": "Nasi Kerabu",
+      "price_sen": 1100,
+      "image": "menu_22.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Prepared by Nasi Kampung. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 23,
+      "stall_id": 4,
+      "name": "Nasi Sambal",
+      "price_sen": 800,
+      "image": "menu_23.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Prepared by Nasi Kampung. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 24,
+      "stall_id": 4,
+      "name": "Nasi Biryani",
+      "price_sen": 1300,
+      "image": "menu_24.jpg",
+      "stock": 40,
+      "tag": "rice",
+      "description": "Prepared by Nasi Kampung. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 25,
+      "stall_id": 5,
+      "name": "Midin Belacan",
+      "price_sen": 800,
+      "image": "menu_25.jpg",
+      "stock": 40,
+      "tag": "vegetarian",
+      "description": "Prepared by Midin Garden. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 26,
+      "stall_id": 5,
+      "name": "Midin Garlic",
+      "price_sen": 800,
+      "image": "menu_26.jpg",
+      "stock": 40,
+      "tag": "vegetarian",
+      "description": "Prepared by Midin Garden. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 27,
+      "stall_id": 5,
+      "name": "Tofu & Mushroom",
+      "price_sen": 900,
+      "image": "menu_27.jpg",
+      "stock": 40,
+      "tag": "vegetarian",
+      "description": "Prepared by Midin Garden. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 28,
+      "stall_id": 5,
+      "name": "Vegetarian Rice",
+      "price_sen": 900,
+      "image": "menu_28.jpg",
+      "stock": 40,
+      "tag": "vegetarian",
+      "description": "Prepared by Midin Garden. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 29,
+      "stall_id": 5,
+      "name": "Vegetable Noodles",
+      "price_sen": 800,
+      "image": "menu_29.jpg",
+      "stock": 40,
+      "tag": "vegetarian",
+      "description": "Prepared by Midin Garden. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 30,
+      "stall_id": 5,
+      "name": "Tempeh Bowl",
+      "price_sen": 900,
+      "image": "menu_30.jpg",
+      "stock": 40,
+      "tag": "vegetarian",
+      "description": "Prepared by Midin Garden. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 31,
+      "stall_id": 6,
+      "name": "Kopi O",
+      "price_sen": 300,
+      "image": "menu_31.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Prepared by Kopi Sungai. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 32,
+      "stall_id": 6,
+      "name": "Kopi Susu",
+      "price_sen": 450,
+      "image": "menu_32.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Prepared by Kopi Sungai. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 33,
+      "stall_id": 6,
+      "name": "Teh C",
+      "price_sen": 350,
+      "image": "menu_33.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Prepared by Kopi Sungai. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 34,
+      "stall_id": 6,
+      "name": "Teh Tarik",
+      "price_sen": 400,
+      "image": "menu_34.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Prepared by Kopi Sungai. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 35,
+      "stall_id": 6,
+      "name": "Milo Ais",
+      "price_sen": 500,
+      "image": "menu_35.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Prepared by Kopi Sungai. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 36,
+      "stall_id": 6,
+      "name": "Iced Latte",
+      "price_sen": 700,
+      "image": "menu_36.jpg",
+      "stock": 40,
+      "tag": "drinks",
+      "description": "Prepared by Kopi Sungai. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 37,
+      "stall_id": 7,
+      "name": "Watermelon Juice",
+      "price_sen": 600,
+      "image": "menu_37.jpg",
+      "stock": 40,
+      "tag": "juices",
+      "description": "Prepared by Buah Segar Bar. Sample menu; ingredients and allergens should be confirmed with the stall.",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Watermelon_juice_in_a_glass.jpg?width=800"
+    },
+    {
+      "id": 38,
+      "stall_id": 7,
+      "name": "Orange Juice",
+      "price_sen": 600,
+      "image": "menu_38.jpg",
+      "stock": 40,
+      "tag": "juices",
+      "description": "Prepared by Buah Segar Bar. Sample menu; ingredients and allergens should be confirmed with the stall.",
+      "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Glass_of_Fresh_Orange_Juice.jpg?width=800"
+    },
+    {
+      "id": 39,
+      "stall_id": 7,
+      "name": "Mango Smoothie",
+      "price_sen": 800,
+      "image": "menu_39.jpg",
+      "stock": 40,
+      "tag": "juices",
+      "description": "Prepared by Buah Segar Bar. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 40,
+      "stall_id": 7,
+      "name": "Fresh Coconut",
+      "price_sen": 700,
+      "image": "menu_40.jpg",
+      "stock": 40,
+      "tag": "juices",
+      "description": "Prepared by Buah Segar Bar. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 41,
+      "stall_id": 7,
+      "name": "Lime Soda",
+      "price_sen": 500,
+      "image": "menu_41.jpg",
+      "stock": 40,
+      "tag": "juices",
+      "description": "Prepared by Buah Segar Bar. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 42,
+      "stall_id": 7,
+      "name": "Sirap Bandung",
+      "price_sen": 450,
+      "image": "menu_42.jpg",
+      "stock": 40,
+      "tag": "juices",
+      "description": "Prepared by Buah Segar Bar. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 43,
+      "stall_id": 8,
+      "name": "Kuih Lapis",
+      "price_sen": 400,
+      "image": "menu_43.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Prepared by Kuih Warisan. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 44,
+      "stall_id": 8,
+      "name": "Kuih Seri Muka",
+      "price_sen": 400,
+      "image": "menu_44.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Prepared by Kuih Warisan. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 45,
+      "stall_id": 8,
+      "name": "Pisang Goreng",
+      "price_sen": 400,
+      "image": "menu_45.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Prepared by Kuih Warisan. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 46,
+      "stall_id": 8,
+      "name": "Kaya Toast",
+      "price_sen": 450,
+      "image": "menu_46.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Prepared by Kuih Warisan. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 47,
+      "stall_id": 8,
+      "name": "Pandan Cake",
+      "price_sen": 500,
+      "image": "menu_47.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Prepared by Kuih Warisan. Sample menu; ingredients and allergens should be confirmed with the stall."
+    },
+    {
+      "id": 48,
+      "stall_id": 8,
+      "name": "Sweet Dessert Bowl",
+      "price_sen": 600,
+      "image": "menu_48.jpg",
+      "stock": 40,
+      "tag": "dessert",
+      "description": "Prepared by Kuih Warisan. Sample menu; ingredients and allergens should be confirmed with the stall."
+    }
+  ]
+}
